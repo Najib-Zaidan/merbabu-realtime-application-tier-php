@@ -1,4 +1,4 @@
-# merbabu-realtime-client-tier-swing
+# merbabu-realtime-application-tier-php
 
 Studi kasus pengembangan aplikasi perangkat lunak desktop cross-platform dengan pendekatan *3-Tier Architecture Pattern* (client-tier, application-tier, data-tier) dan *Layered Architecture Pattern* (presentation layer, business logic layer, data access layer, data source layer), dilengkapi *Realtime Server* berbasis WebSocket. Tema: Sistem Informasi Penyewaan Alat Camping (Merbabu Base Camp).
 
