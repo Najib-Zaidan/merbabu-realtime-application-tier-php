@@ -83,3 +83,14 @@ C:\xampp\php\php.exe -S localhost:8080 -t public public/index.php
 ```
 (jalankan dari folder proyek application-tier). Pastikan `extension=pdo_mysql` aktif di `C:\xampp\php\php.ini`
 dan database `db_merbabu_base_camp` sudah ada. User/password di `config/config.php` default XAMPP: root, kosong.
+
+## Modul Master Data
+| Method | Alamat | Fungsi |
+|---|---|---|
+| GET | `/kategori` | Daftar kategori |
+| GET | `/alat`, `/alat/{id}` | Daftar/detail alat. Query: `search`, `status`, `page`, `per_page` |
+| POST / PUT | `/alat`, `/alat/{id}` | Tambah/ubah alat |
+| DELETE | `/alat/{id}` | Menonaktifkan alat (409 jika sedang disewa) |
+| GET | `/penyewa`, `/penyewa/{id}` | Daftar/detail penyewa. Query: `search`, `page`, `per_page` |
+| POST / PUT | `/penyewa`, `/penyewa/{id}` | Tambah/ubah penyewa |
+| DELETE | `/penyewa/{id}` | Hapus (409 jika punya riwayat sewa) |
